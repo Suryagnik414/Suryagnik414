@@ -10,7 +10,7 @@
 - 🤝 Open to collaborating on innovative and impactful tech projects  
 - ⚡ I love turning ideas into working prototypes  
 
-📫 Reach me at: your-email@example.com
+📫 Reach me at: bramhastraa2.0@gmail.com
 
 
 ### 🛠️ Tech Stack
