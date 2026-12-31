@@ -20,6 +20,18 @@ I study **Electronics and Communication Engineering at Academy of Technology**. 
 
 **Try a 45-second experiment.** Leave your phone still, then walk between it and your router. Repeat the test without walking and compare the two signal traces. [Watch the demo](https://github.com/Suryagnik414/WaveStride/blob/main/media/WaveStride.mp4) · [Run it on Android](https://github.com/Suryagnik414/WaveStride#run-your-first-experiment)
 
+## ECE lab collection
+
+Ten reproducible experiments with code, tests and plotted results. Each uses simulated data or a software testbench. Change one parameter in the README to see which assumptions matter.
+
+| Area | First experiment | Second experiment |
+| --- | --- | --- |
+| Digital communications | [OFDM channel estimation](https://github.com/Suryagnik414/OFDM-Link-Lab) | [Soft vs. hard Viterbi decoding](https://github.com/Suryagnik414/Viterbi-Link-Lab) |
+| Embedded systems | [UART transmitter in SystemVerilog](https://github.com/Suryagnik414/UART-RTL-Lab) | [50 Hz notch filter in C](https://github.com/Suryagnik414/Fixed-Point-Notch) |
+| RF and antennas | [MVDR beamforming](https://github.com/Suryagnik414/Array-Beamformer) | [RF impedance matching](https://github.com/Suryagnik414/RF-Matching-Lab) |
+| Signal processing | [Adaptive echo cancellation](https://github.com/Suryagnik414/Adaptive-Echo-Canceller) | [Clock jitter and ADC resolution](https://github.com/Suryagnik414/ADC-Spectrum-Lab) |
+| Control and estimation | [Motor speed and PI windup](https://github.com/Suryagnik414/Motor-Speed-Control) | [Kalman tilt estimation](https://github.com/Suryagnik414/IMU-Tilt-Fusion) |
+
 ## My workbench
 
 <p>
